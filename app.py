@@ -325,7 +325,7 @@ def temperature_gauge(label, temperature):
         f"""
             <div style="padding: 8px 0 20px 0;">
 
-            <div style="font-size: 15px; color: #BDD8E9;">
+            <div style="font-size: 15px; color: #12344D;">
                 {label}
             </div>
 
@@ -376,7 +376,7 @@ def temperature_gauge(label, temperature):
                 height: 25px;
                 margin-top: 8px;
                 font-size: 11px;
-                color: #BDD8E9;
+                color: #12344D;
             ">
                 <span style="position:absolute; left:0;">
                     -20°F
