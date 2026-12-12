@@ -16,7 +16,22 @@ st.set_page_config(
 
 st.title("❄️ Winter Explorer")
 st.subheader("Your Smart Winter Adventure Planner")
-st.caption("Don't hibernate. Explore smarter.")
+st.markdown(
+    """
+    <p style="
+        font-size: 26px;
+        font-weight: 700;
+        font-style: italic;
+        color: #38BDF8;
+        letter-spacing: 0.5px;
+        margin-top: 8px;
+        margin-bottom: 24px;
+    ">
+        Don't hibernate. Explore smarter.
+    </p>
+    """,
+    unsafe_allow_html=True
+)
 
 
 @st.cache_data(ttl=900)
