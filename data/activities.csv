@@ -1,0 +1,12 @@
+
+name,city,activity,difficulty,duration_hours,latitude,longitude,family_friendly,exposure,requires_snow,description,website
+Lincoln Woods State Park,Lincoln,Hiking,Moderate,2,41.8911,-71.4319,1,Sheltered,0,Woodland trails surrounding Olney Pond,https://riparks.ri.gov/parks/lincoln-woods-state-park
+Lincoln Woods State Park,Lincoln,Snowshoeing,Moderate,2,41.8911,-71.4319,1,Sheltered,1,Explore snow-covered woodland trails,https://riparks.ri.gov/parks/lincoln-woods-state-park
+Colt State Park,Bristol,Walking,Easy,1,41.6778,-71.2972,1,Exposed,0,Scenic waterfront paths overlooking Narragansett Bay,https://riparks.ri.gov/parks/colt-state-park
+Colt State Park,Bristol,Snowshoeing,Easy,1.5,41.6778,-71.2972,1,Exposed,1,Explore open fields after snowfall,https://riparks.ri.gov/parks/colt-state-park
+Goddard Memorial State Park,Warwick,Hiking,Easy,1.5,41.6587,-71.4378,1,Sheltered,0,Woodland trails and open parkland,https://riparks.ri.gov/parks/goddard-memorial-state-park
+Goddard Memorial State Park,Warwick,Cross-country skiing,Moderate,2,41.6587,-71.4378,0,Sheltered,1,Explore ungroomed park terrain with sufficient snow,https://riparks.ri.gov/parks/goddard-memorial-state-park
+Roger Williams Park,Providence,Walking,Easy,1,41.7862,-71.4194,1,Mixed,0,Scenic walking paths and ponds,https://www.providenceri.gov/parks/roger-williams-park/
+Roger Williams Park,Providence,Photography,Easy,1,41.7862,-71.4194,1,Mixed,0,Winter landscapes and historic architecture,https://www.providenceri.gov/parks/roger-williams-park/
+Beavertail State Park,Jamestown,Hiking,Moderate,2,41.4535,-71.3995,0,Exposed,0,Coastal hiking and ocean views,https://riparks.ri.gov/parks/beavertail-state-park
+Beavertail State Park,Jamestown,Photography,Easy,1,41.4535,-71.3995,1,Exposed,0,Photograph dramatic winter seascapes,https://riparks.ri.gov/parks/beavertail-state-park
