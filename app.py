@@ -4,6 +4,7 @@ import pandas as pd
 import pydeck as pdk
 import altair as alt
 from packing import generate_packing_list
+import requests
 
 from weather import (
     get_weather, 
@@ -396,7 +397,7 @@ def temperature_gauge(label, temperature):
     )
 
 
-@st.cache_data(ttl=900)
+@st.cache_data(ttl=3600)
 def load_weather(latitude, longitude):
     return get_weather(latitude, longitude)
 
@@ -464,8 +465,20 @@ try:
     forecast = get_daily_forecast(weather)
     hourly_forecast = get_hourly_forecast(weather)
 
-except Exception as error:
-    st.error(f"Unable to load weather: {error}")
+#except Exception as error:
+except requests.exceptions.HTTPError as e:
+    if e.response is not None and e.response.status_code == 429:
+        st.warning(
+            "Weather service is temporarily busy. "
+            "Please try again later."
+        )
+    else:
+        st.error("Weather data is temporarily unavailable.")
+
+    st.stop()
+
+except Exception as e:
+    st.error("Unable to retrieve weather data.")
     st.stop()
 
 
