@@ -140,13 +140,29 @@ def generate_packing_list(activity):
             "Skate guards"
         ])
 
-    elif activity_type in ["Sledding", "Snow tubing"]:
+    elif activity_type == "Sledding":
         equipment.extend([
-            "Activity-appropriate sled or tube",
+            "Sled",
             "Helmet"
         ])
 
-        clothing.append("Waterproof snow pants")
+        clothing.extend([
+            "Waterproof snow pants",
+            "Waterproof gloves",
+            "Waterproof winter boots"
+        ])
+
+    elif activity_type == "Snow tubing":
+        equipment.extend([
+            "Helmet",
+            "Tubing reservation or ticket"
+        ])
+
+        clothing.extend([
+            "Waterproof snow pants",
+            "Waterproof gloves",
+            "Waterproof winter boots"
+        ])
 
     if activity["duration_hours"] >= 3:
         equipment.extend([

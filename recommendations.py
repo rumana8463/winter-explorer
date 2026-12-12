@@ -271,12 +271,16 @@ def recommend_activities(
         availability = "No special snow requirement"
 
         # Downhill skiing
-        if activity["activity"] == "Downhill skiing":
+        if activity["activity"] in [
+            "Downhill skiing",
+            "Ice skating",
+            "Snow tubing"
+        ]:
 
-            availability = "Check resort operations"
+            availability = "Check venue operations"
 
             reasons.append(
-                "Verify ski resort operating status"
+                "Verify venue operating status"
             )
 
         # Natural snow activities
